@@ -1,0 +1,148 @@
+/* Colores */
+:root {
+  --navy: 5 47 74;
+  --ice: 223 242 254;
+  --cyan: 116 212 255;
+}
+
+/* Scroll */
+html {
+  scroll-padding-top: 4rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Fonts */
+body {
+  font-family: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-logo {
+  font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Bg hero */
+.hero {
+  background: url("./assets/background.webp") center / cover;
+}
+
+/* Fondos */
+.bg-navy {
+  background-color: rgb(var(--navy));
+}
+.bg-navy-40 {
+  background-color: rgb(var(--navy) / 0.4);
+}
+.bg-ice {
+  background-color: rgb(var(--ice));
+}
+.bg-cyan {
+  background-color: rgb(var(--cyan));
+}
+
+/* Textos */
+.text-navy {
+  color: rgb(var(--navy));
+}
+.text-ice {
+  color: rgb(var(--ice));
+}
+.text-ice-80 {
+  color: rgb(var(--ice) / 0.8);
+}
+
+/* Bordes */
+.border-ice-20 {
+  border-color: rgb(var(--ice) / 0.2);
+}
+.border-ice-30 {
+  border-color: rgb(var(--ice) / 0.3);
+}
+.border-ice-40 {
+  border-color: rgb(var(--ice) / 0.4);
+}
+.border-cyan-50 {
+  border-color: rgb(var(--cyan) / 0.5);
+}
+
+/* Links menu pc */
+.nav-link:hover {
+  background-color: rgb(var(--cyan));
+  color: rgb(var(--navy));
+}
+
+/* Links menu mobile */
+.menu-link:hover {
+  color: rgb(var(--cyan));
+}
+
+/* Boton contacto */
+.btn-contacto {
+  border-color: rgb(var(--navy));
+  color: rgb(var(--navy));
+}
+.btn-contacto:hover {
+  background-color: rgb(var(--navy));
+  color: rgb(var(--ice));
+}
+
+/* Boton form */
+.btn-enviar {
+  background-color: rgb(var(--cyan));
+  border-color: rgb(var(--cyan));
+  color: rgb(var(--navy));
+}
+.btn-enviar:hover {
+  background-color: rgb(var(--navy));
+  color: rgb(var(--cyan));
+}
+
+/* Inputs */
+.input {
+  border-color: rgb(var(--ice) / 0.4);
+  color: rgb(var(--ice));
+}
+.input::placeholder {
+  color: rgb(var(--ice) / 0.7);
+}
+.input:focus {
+  border-color: rgb(var(--cyan));
+}
+
+/* Animaciones */
+@keyframes desde-izquierda {
+  from {
+    transform: translateX(-80vw);
+  }
+}
+
+@keyframes desde-derecha {
+  from {
+    transform: translateX(80vw);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .vaso-izq {
+    animation: desde-izquierda 1s ease-out;
+  }
+  .vaso-der {
+    animation: desde-derecha 1s ease-out;
+  }
+}
+
+@keyframes entrar-menu {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #menu-movil {
+    animation: entrar-menu 0.3s ease-out;
+  }
+}
